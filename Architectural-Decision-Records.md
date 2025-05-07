@@ -9,7 +9,7 @@ There are various options available to us, like the JSONB data type in PostgreSQ
 
 
 
-## 012: Use of queues for asynchronous messaging between order and downstream services
+## 002: Use of queues for asynchronous messaging between order and downstream services
 Status Accepted
 
 Context
