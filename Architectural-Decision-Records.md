@@ -1,5 +1,3 @@
-# **Archictectural Decision Records**
-
 ## **001 Use relational store for customer survey service**
 
 **Status:** 
