@@ -1,15 +1,29 @@
-## **001 Use relational store for customer survey service**
+## ADR-001 Use relational store for customer survey service
 
-**Status:** 
-Request For Comments
+**Status:** Accepted
 
 **Context:**
-We need to simplify how we store customer survey responses. The data currently resides in a relational store, and its rigid schema requirements have become challenging as we evolve the surveys (for example, introducing different or extended surveys for our premium customers).
-There are various options available to us, like the JSONB data type in PostgreSQL or document stores such as MongoDB.
+
+The Survey Service, that provides surveys to customers, needs to store the surveys results.
+We can use relational (Postgres, MySQL) or document storage (MongoDb).
+
+**Decision:**
+
+We will use relational store for survey service
+
+**Consequences**
+
+We will have a structured model data for questions, options and user responses, what improve consistency, data integrity, enable complex queries for analytics and easy integration with BI tools. But will have rigid schema, difficul hard to scale horizontally.
+
+**Governance**
+ - Define Clear Data Models and Ownership (using Entity Framework Core to model entities and enforce schema alignment).
+ - Enforce Referential Integrity (use foreign keys, primary keys, constraints)
+ - Apply annotations and Fluent API to enforce constraints 
+ - Add Soft Deletes using IsDeleted flags rather than hard deletes for auditability.
+ - Use role-based access control for actions like creating or viewing survey results.
 
 
-
-## 002: Use of queues for asynchronous messaging between order and downstream services
+## ADR-002: Use of queues for asynchronous messaging between order and downstream services
 
 **Status:** Accepted
 
