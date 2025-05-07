@@ -1,6 +1,6 @@
 ## ADR-001 Use relational store for customer survey service
 
-**Status:** ~~Accepted~~, Superseded By 003
+**Status:** ~~Accepted~~, Superseded By [ADR-003](#adr-003-use-document-store-for-customer-survey-service)
 
 **Context:**
 
@@ -43,7 +43,7 @@ Queues mean a higher degree of coupling between services. We will need to provis
 
 ## ADR-003 Use document store for customer survey service
 
-**Status:** Accepted, Supersedes 001
+**Status:** Accepted, Supersedes [ADR-001](#adr-001-use-relational-store-for-customer-survey-service)
 
 **Context:**
 
